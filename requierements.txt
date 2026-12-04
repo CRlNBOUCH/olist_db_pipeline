@@ -1,2 +1,0 @@
-snowflake = 1.12.1
-dbt-snowflake = 1.12.0
